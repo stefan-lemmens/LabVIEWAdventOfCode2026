@@ -1,0 +1,20 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Update Tile.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+        <Custom>
+          <Probe signalUID="1685" menuID="186" itemID="3" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\conditional\ConditionalBoolean.vi"/>
+        </Custom>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
